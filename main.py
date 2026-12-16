@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "I can't come in today because my cat sat on my keyboard, "
-    "resigned on my behalf, and HR accepted it faster than any of my leave requests."
+    "I can't work today: my cat sat on my keyboard, resigned for me, "
+    "and HR accepted it faster than any of my leave requests."
 )
 
 
